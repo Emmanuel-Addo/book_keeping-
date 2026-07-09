@@ -1,0 +1,7 @@
+{
+  "lastChangelogVersion": "0.80.3",
+  "theme": "dark",
+  "defaultProvider": "google",
+  "defaultModel": "gemini-2.5-flash",
+  "defaultThinkingLevel": "high"
+}

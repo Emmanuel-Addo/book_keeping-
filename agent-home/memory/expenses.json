@@ -1,0 +1,18 @@
+{
+  "expenses": [],
+  "summary": {
+    "totalExpenses": 0,
+    "totalAmount": 0,
+    "lastUpdated": null,
+    "categories": {
+      "food": { "count": 0, "total": 0 },
+      "transport": { "count": 0, "total": 0 },
+      "utilities": { "count": 0, "total": 0 },
+      "subscriptions": { "count": 0, "total": 0 },
+      "office": { "count": 0, "total": 0 },
+      "entertainment": { "count": 0, "total": 0 },
+      "health": { "count": 0, "total": 0 },
+      "misc": { "count": 0, "total": 0 }
+    }
+  }
+}

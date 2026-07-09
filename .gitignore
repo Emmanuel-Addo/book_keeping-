@@ -1,8 +1,10 @@
 # Dependencies
 node_modules/
 
-# Agent home (contains secrets)
-agent-home/
+# Agent home secrets
+agent-home/auth.json
+agent-home/sessions/
+agent-home/bin/
 
 # Environment variables and secrets
 .env

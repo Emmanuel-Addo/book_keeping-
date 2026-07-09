@@ -1,0 +1,23 @@
+{
+  "user": {
+    "name": "",
+    "currency": "USD",
+    "dateFormat": "YYYY-MM-DD"
+  },
+  "budgets": {
+    "food": null,
+    "transport": null,
+    "utilities": null,
+    "subscriptions": null,
+    "office": null,
+    "entertainment": null,
+    "health": null,
+    "misc": null
+  },
+  "preferences": {
+    "defaultCategory": "misc",
+    "confirmBeforeSaving": true,
+    "autoCategorize": false
+  },
+  "learnedPatterns": []
+}
